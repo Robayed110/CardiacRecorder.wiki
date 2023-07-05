@@ -1,4 +1,5 @@
-Welcome to the Cardiac Recorder wiki!
+# Welcome to the Cardiac Recorder wiki!
+
 # Cardiac Recorder
 **Cardiac Recorder** is an advanced health tracking mobile app specifically designed to monitor and record vital cardiac parameters. It has the ability to accurately capture and store systolic and diastolic blood pressure as well as heart rate data. 
 
@@ -7,11 +8,7 @@ Welcome to the Cardiac Recorder wiki!
 
 
 
-# Objectives
-
-* To record Systolic and diastolic pressure of users.
-* To record Heart Rate of users.
-* To monitor all records
+[README](https://github.com/Robayed110/CardiacRecorder/blob/master/README.md)
 
 
 
