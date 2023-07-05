@@ -16,7 +16,8 @@ Here details about android application 'Cardiac Recorder' can be found.
 | Github Profile: [Atik](https://github.com/atik107)| Github Profile: [Robayed](https://github.com/Robayed110)|
 
 
-
+# Mock Up
+*images will be added
 
 # Final Project Video
 
