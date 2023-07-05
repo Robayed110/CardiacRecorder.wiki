@@ -17,9 +17,8 @@ Here details about android application 'Cardiac Recorder' can be found.
 
 
 ## Final Project Video
-* video link
 
-
+ *video link
 
 
 
