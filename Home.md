@@ -10,7 +10,7 @@ Here details about android application 'Cardiac Recorder' can be found.
 
 |  | |
 |:---|:---|
-| <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/atik.jpg" alt="Atik" width="300px"> | <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/robayed.jpg" alt="Robayed" width="300px"> |
+| <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/atik.jpg" alt="Atik" height="350px" width="320px"> | <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/robayed.jpg" alt="Robayed"   height="350px" width="320px"> |
 | Atiqul Islam Atik| Mohammad Robayed|
 | Roll: 1907107| Roll: 1907110|
 | Github Profile: [Atik](https://github.com/atik107)| Github Profile: [Robayed](https://github.com/Robayed110)|
