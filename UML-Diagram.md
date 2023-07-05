@@ -1,4 +1,4 @@
 # UML Diagram
 
-*pic will be added
+* pic will be added
 * details will be added
