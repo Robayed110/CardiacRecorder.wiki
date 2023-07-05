@@ -1,14 +1,26 @@
 # Welcome to the Cardiac Recorder wiki!
-
-# Cardiac Recorder
-**Cardiac Recorder** is an advanced health tracking mobile app specifically designed to monitor and record vital cardiac parameters. It has the ability to accurately capture and store systolic and diastolic blood pressure as well as heart rate data. 
+Here details about android application 'CardiacRecorder' can be found.
 
 
-**Cardiac Recorder** empowers users to keep a comprehensive record of their cardiovascular health. This user-friendly app offers valuable insights and assists in tracking progress towards a healthier heart, enabling proactive management of cardiac well-being.
-
-
-
+## Cardiac Recorder Readme File
 [README](https://github.com/Robayed110/CardiacRecorder/blob/master/README.md)
+
+
+##  Team Members
+
+|  | |
+|:---|:---|
+| <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/atik.jpg" alt="Atik" width="300px"> | <img src="https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/robayed.jpg" alt="Robayed" width="300px"> |
+| Atiqul Islam Atik| Mohammad Robayed|
+| Roll: 1907107| Roll: 1907110|
+| Github Profile: [Atik](https://github.com/atik107)| Github Profile: [Robayed](https://github.com/Robayed110)|
+
+
+
+## Final Project Video
+
+
+
 
 
 
