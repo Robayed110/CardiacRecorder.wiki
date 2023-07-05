@@ -6,4 +6,11 @@
 
 
 
+# Objectives
+
+* To record Systolic and diastolic pressure of users.
+* To record Heart Rate of users.
+* To monitor all records
+
+
 
