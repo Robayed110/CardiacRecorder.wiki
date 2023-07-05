@@ -1,12 +1,12 @@
 # Welcome to the Cardiac Recorder wiki!
-Here details about android application 'CardiacRecorder' can be found.
+Here details about android application 'Cardiac Recorder' can be found.
 
 
-## Cardiac Recorder Readme File
+# Cardiac Recorder Readme File
 [README](https://github.com/Robayed110/CardiacRecorder/blob/master/README.md)
 
 
-##  Team Members
+# Team Members
 
 |  | |
 |:---|:---|
@@ -16,8 +16,8 @@ Here details about android application 'CardiacRecorder' can be found.
 | Github Profile: [Atik](https://github.com/atik107)| Github Profile: [Robayed](https://github.com/Robayed110)|
 
 
-
 ## Final Project Video
+* video link
 
 
 
