@@ -2,11 +2,11 @@
 Here details about android application 'Cardiac Recorder' can be found.
 
 
-# Cardiac Recorder Readme File
+## Cardiac Recorder Readme File
 [README](https://github.com/Robayed110/CardiacRecorder/blob/master/README.md)
 
 
-# Team Members
+## Team Members
 
 |  | |
 |:---|:---|
@@ -16,23 +16,23 @@ Here details about android application 'Cardiac Recorder' can be found.
 | Github Profile: [Atik](https://github.com/atik107)| Github Profile: [Robayed](https://github.com/Robayed110)|
 
 
-# Important Links
+## Important Links
 
 * [Mock Up](https://github.com/Robayed110/CardiacRecorder/wiki/Mock-Up)
 * [UML Diagram](https://github.com/Robayed110/CardiacRecorder/wiki/UML-Diagram)
 * [Java Doc Hosting](https://robayed110.github.io/CardiacRecorder/)
  
 
-# Final Project Video
+## Final Project Video
 
  *video link
 
 
-# Testing Video (UI,Intent,Continuous Integration Testing)
+## Testing Video (UI,Intent,Continuous Integration Testing)
 * link will be added
 
 
-# Javadoc Hosting 
+## Javadoc Hosting 
 [JavaDoc](https://robayed110.github.io/CardiacRecorder/)
 
 
