@@ -28,7 +28,8 @@ Here details about android application 'Cardiac Recorder' can be found.
 * link will be added
 
 
-
+# Javadoc Hosting 
+[JavaDoc](https://robayed110.github.io/CardiacRecorder/)
 
 
 
