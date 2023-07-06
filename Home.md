@@ -29,12 +29,6 @@ Here details about android application 'Cardiac Recorder' can be found.
  *video link
 
 
-## Testing Video (UI,Intent,Continuous Integration Testing)
-* link will be added
-
-
-## Javadoc Hosting 
-[JavaDoc](https://robayed110.github.io/CardiacRecorder/)
 
 
 
