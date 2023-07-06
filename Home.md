@@ -37,26 +37,29 @@ Here details about android application 'Cardiac Recorder' can be found.
 # Mock UP 
 All UI mock up are given here
 
-### Splash Screen
+## Splash Screen
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/00.jpg)
 
-### Log In
+## Log In
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/002.jpg)
 
-### New User Register 
+## New User Register 
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/003.jpg)
 
-### Reset Password 
+## Reset Password 
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/004.jpg)
 
-### Statistics
+## Statistics
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/005.jpg)
 
-### User Info
+## User Info
 ![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/006.jpg)
 
-### Edit Info
-![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/007.jpg)
+## Add Info
+![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/add_01.jpg)
+
+## Edit Info
+![](https://github.com/Robayed110/CardiacRecorder/blob/master/App_Images/update_01.jpg)
 
 
 
