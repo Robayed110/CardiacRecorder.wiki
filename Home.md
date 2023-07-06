@@ -26,10 +26,14 @@ Here details about android application 'Cardiac Recorder' can be found.
 
 ## Final Project Video
 
- *video link
+ Final Project video 
 
 
 
+
+
+
+https://github.com/Robayed110/CardiacRecorder/assets/98636274/fade7bc5-9320-4986-bc94-ea3e6c8c39cd
 
 
 
