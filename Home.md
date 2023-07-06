@@ -22,6 +22,7 @@ Here details about android application 'Cardiac Recorder' can be found.
 * [UML Diagram](https://github.com/Robayed110/CardiacRecorder/wiki/UML-Diagram)
 * [Java Doc Hosting](https://robayed110.github.io/CardiacRecorder/)
 * [Unit Test](https://github.com/Robayed110/CardiacRecorder/wiki/Unit-Test)
+* [UI Test](https://github.com/Robayed110/CardiacRecorder/wiki/UI-Test)
 
 ## Final Project Video
 
